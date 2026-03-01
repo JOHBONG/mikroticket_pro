@@ -1,0 +1,12 @@
+android {
+    namespace "com.johbong.pro"
+    compileSdkVersion 34
+
+    defaultConfig {
+        applicationId "com.johbong.pro"
+        minSdkVersion 21
+        targetSdkVersion 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
