@@ -8,7 +8,6 @@ android {
     namespace "com.johbong.pro"
     compileSdkVersion 34
 
-    // THIS FIXES THE "JVM TARGET" ERROR
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
