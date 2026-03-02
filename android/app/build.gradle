@@ -1,7 +1,5 @@
 plugins {
     id "com.android.application"
-    apply from: 
-    "$flutterRoot/packages/flutter_tools/gradle/flutter.gradle"
     id "dev.flutter.flutter-gradle-plugin"
     id "kotlin-android"
 }
